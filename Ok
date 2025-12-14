@@ -1,0 +1,112 @@
+index.html
+https://tsuruaddress-crypto.github.io/new-year-resolution/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My New Year Resolutions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+    }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #ffd369;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #00e5ff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My New Year Resolutions</h1>
+    <p>A fresh year. A stronger me.</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>🎯 Main Goals</h2>
+      <ul>
+        <li>Train consistently and stay disciplined</li>
+        <li>Improve my skills step by step</li>
+        <li>Stay healthy both physically and mentally</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🥊 Boxing Resolutions</h2>
+      <ul>
+        <li>Train boxing at least <span class="highlight">4–5 times a week</span></li>
+        <li>Improve footwork, stamina, and technique</li>
+        <li>Never give up, even when training is hard</li>
+        <li>Help coach my friends and support their progress</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🧠 Mindset</h2>
+      <ul>
+        <li>Be patient and trust the process</li>
+        <li>Respect my coaches, teammates, and myself</li>
+        <li>Use boxing lessons in daily life</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>📅 My Promise</h2>
+      <p>
+        This year, I promise to stay focused, work hard, and grow stronger every day.
+        Progress may be slow, but I will keep moving forward.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 My New Year Resolution | Stay Strong 💪
+  </footer>
+</body>
+</html>
+
+
